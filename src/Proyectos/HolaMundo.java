@@ -7,7 +7,7 @@ public class HolaMundo {
 		System.out.println("Hola Mundo");
 	}
 	
-/*Texto definitivo en master
+/*Texto definitivo en master/Texto de la rama resuelto con merge
  * 
  */
 
